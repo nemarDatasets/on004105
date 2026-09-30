@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BCIT Auditory Cueing",
-  "description": "The BCIT Auditory Cueing dataset comprises EEG, eye-tracking, and vehicle performance data collected during prolonged simulated driving tasks with auditory cues and lateral perturbations. Subjects performed two 45-minute driving conditions: one with randomly presented auditory tones and another with tones predictive of vehicle perturbations. The study was designed to identify driver fatigue biomarkers through analysis of EEG data in relation to objective performance measures and subjective fatigue scales.",
-  "methods_description": "Subjects performed simulated driving tasks using a Real Time Technologies driving simulator (900 Hz video refresh rate, 100 Hz vehicle data logging). EEG was recorded using BioSemi 64-channel systems with 4 eye and 2 mastoid channels at 2048 Hz sampling rate. Eye tracking was performed using Sensomotoric Instruments REDEYE250. The Auditory Cueing protocol consisted of two 45-minute driving conditions with lateral vehicle perturbations: Condition A with randomly presented auditory tones and Condition B with tones predictive of perturbation onset. Dependent measures included reaction times, vehicle control metrics (steering angle, lane position, heading error), and subjective fatigue scales (TIFS, KSS, VAS-F).",
+  "description": "EEG and behavioral dataset from a prolonged simulated driving study in which participants completed two 45-minute driving sessions with lateral perturbations and auditory cues. Cues were either random or predictive of perturbation onset. The study was designed to identify driver fatigue biomarkers from EEG and to compare them with objective driving performance measures. Data are in BIDS format and include EEG, eye tracking and vehicle logs.",
+  "methods_description": "Participants drove a simulator (Real Time Technologies) on a long, straight road, steering and maintaining speed while lateral perturbations were applied. EEG was recorded with BioSemi 64(+8) channel systems, plus 4 eye and 2 mastoid channels, at 2048 Hz. Eye tracking used an SMI REDEYE250. Vehicle logs were sampled at 100 Hz. Participants first completed a practice session and a 15-minute calibration drive. They then completed Auditory Cueing conditions A and B, counter-balanced across subjects. Condition A used random tones and condition B used tones predictive of perturbation onset.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,10 @@
       "term": "EEG"
     },
     {
-      "term": "driver fatigue"
+      "term": "driving simulation"
     },
     {
-      "term": "simulated driving"
+      "term": "fatigue"
     },
     {
       "term": "auditory cueing"
@@ -33,17 +33,17 @@
       "term": "eye tracking"
     },
     {
-      "term": "motor control"
+      "term": "perturbation"
     },
     {
-      "term": "vigilance"
+      "term": "Electroencephalography"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.neuroimage.2017.02.057.",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1016/j.neuroimage.2019.116361",
@@ -61,11 +61,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004105",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.1016/j.neuroimage.2017.02.057",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
@@ -74,6 +69,11 @@
       "identifier": "10.18112/openneuro.ds004105.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004105",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -87,7 +87,7 @@
     "eeg"
   ],
   "sizes": [
-    "21.9 GB (47 files)"
+    "20.37 GB (47 files)"
   ],
   "formats": [
     ".json",
